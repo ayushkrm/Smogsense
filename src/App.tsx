@@ -92,7 +92,7 @@ export default function App() {
       <a href="#main" className="skip">Skip to content</a>
       <header className="hero">
         <div className="wrap">
-          <p className="brand"><img src="/logo.svg" alt="" width="44" height="44" /> SmogSense</p>
+          <p className="brand"><img src="/logo.svg" alt="" width="36" height="36" /> SmogSense</p>
           <h1>Breathe smarter through <mark>smog season</mark></h1>
           <p className="tag">Live air quality + Gemini-powered routines, indoor hacks and greener swaps for your family.</p>
           <LocationBar onSelect={selectPlace} busy={loadingAir} />

@@ -52,7 +52,7 @@ function Stat({ k, v, u }: { k: string; v: number; u: string }) {
   return (
     <div className="stat">
       <dt>{k}</dt>
-      <dd>{Math.round(v * 10) / 10} <small>{u}</small></dd>
+      <dd>{Math.round(v)} <small>{u}</small></dd>
     </div>
   );
 }
