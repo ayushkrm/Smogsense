@@ -10,12 +10,12 @@ export interface AqiBand {
 
 // US EPA AQI bands
 export const AQI_BANDS: AqiBand[] = [
-  { max: 50, label: 'Good', level: 'low', color: '#B8F2D6', advice: 'Air is clean. Ventilate and go outside freely.' },
-  { max: 100, label: 'Moderate', level: 'moderate', color: '#FFF0A3', advice: 'Acceptable. Unusually sensitive people should limit long exertion.' },
-  { max: 150, label: 'Unhealthy for sensitive groups', level: 'high', color: '#FFCFB3', advice: 'Children, elderly and people with lung/heart issues should reduce outdoor exertion.' },
-  { max: 200, label: 'Unhealthy', level: 'high', color: '#FFADAD', advice: 'Everyone should cut outdoor exertion. Wear an N95 outside.' },
-  { max: 300, label: 'Very unhealthy', level: 'severe', color: '#D9C9FF', advice: 'Stay indoors with windows shut and a purifier running.' },
-  { max: Infinity, label: 'Hazardous', level: 'severe', color: '#B79CFF', advice: 'Health emergency conditions. Avoid all outdoor activity.' },
+  { max: 50, label: 'Good', level: 'low', color: '#9BE59B', advice: 'Air is clean. Ventilate and go outside freely.' },
+  { max: 100, label: 'Moderate', level: 'moderate', color: '#FFE066', advice: 'Acceptable. Unusually sensitive people should limit long exertion.' },
+  { max: 150, label: 'Unhealthy for sensitive groups', level: 'high', color: '#FFC15E', advice: 'Children, elderly and people with lung/heart issues should reduce outdoor exertion.' },
+  { max: 200, label: 'Unhealthy', level: 'high', color: '#FF8A80', advice: 'Everyone should cut outdoor exertion. Wear an N95 outside.' },
+  { max: 300, label: 'Very unhealthy', level: 'severe', color: '#FF5C5C', advice: 'Stay indoors with windows shut and a purifier running.' },
+  { max: Infinity, label: 'Hazardous', level: 'severe', color: '#E03131', advice: 'Health emergency conditions. Avoid all outdoor activity.' },
 ];
 
 export function aqiBand(aqi: number): AqiBand {
