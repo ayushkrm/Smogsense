@@ -1,4 +1,4 @@
-import type { AirSnapshot, HourPoint, Place } from './types';
+import type { AirSnapshot, HourPoint, Place } from './types.js';
 
 const AIR = 'https://air-quality-api.open-meteo.com/v1/air-quality';
 const WX = 'https://api.open-meteo.com/v1/forecast';

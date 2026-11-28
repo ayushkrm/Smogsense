@@ -1,6 +1,6 @@
-import { PLAN_SCHEMA, SYSTEM_PROMPT, buildAskPrompt, buildContext, buildPlanPrompt } from './prompt';
-import { parsePlan, sanitizeProfile, sanitizeSnapshot } from './validate';
-import type { Plan } from './types';
+import { PLAN_SCHEMA, SYSTEM_PROMPT, buildAskPrompt, buildContext, buildPlanPrompt } from './prompt.js';
+import { parsePlan, sanitizeProfile, sanitizeSnapshot } from './validate.js';
+import type { Plan } from './types.js';
 
 export interface AdviseResult { status: number; body: { plan?: Plan; answer?: string; error?: string } }
 

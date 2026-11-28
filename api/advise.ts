@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { advise } from '../src/lib/gemini';
+import { advise } from '../src/lib/gemini.js';
 
 // Best-effort per-instance rate limit: 20 requests / minute / IP.
 const hits = new Map<string, { n: number; t: number }>();

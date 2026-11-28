@@ -1,6 +1,6 @@
-import { aqiBand, bestWindow, cigarettesEquivalent, smogTrapRisk, worstHour } from './aqi';
-import { COMMUTE_FACTORS, COOKING_LABEL, HEATING_LABEL, commuteImpact, indoorRiskScore } from './impact';
-import type { AirSnapshot, Profile } from './types';
+import { aqiBand, bestWindow, cigarettesEquivalent, smogTrapRisk, worstHour } from './aqi.js';
+import { COMMUTE_FACTORS, COOKING_LABEL, HEATING_LABEL, commuteImpact, indoorRiskScore } from './impact.js';
+import type { AirSnapshot, Profile } from './types.js';
 
 /** Facts computed deterministically so the model explains real numbers instead of inventing them. */
 export function buildContext(snap: AirSnapshot, p: Profile) {

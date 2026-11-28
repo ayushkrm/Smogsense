@@ -1,4 +1,4 @@
-import type { HourPoint, Weather } from './types';
+import type { HourPoint, Weather } from './types.js';
 
 export interface AqiBand {
   max: number;

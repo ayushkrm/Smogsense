@@ -1,5 +1,5 @@
-import { clamp } from './impact';
-import type { AirSnapshot, CommuteMode, CookingFuel, Heating, HourPoint, Plan, Profile } from './types';
+import { clamp } from './impact.js';
+import type { AirSnapshot, CommuteMode, CookingFuel, Heating, HourPoint, Plan, Profile } from './types.js';
 
 const MODES: CommuteMode[] = ['petrol_car', 'diesel_car', 'two_wheeler', 'auto_cng', 'bus', 'metro', 'cycle_walk', 'wfh'];
 const FUELS: CookingFuel[] = ['lpg_png', 'electric', 'biomass_kerosene'];

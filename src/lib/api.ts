@@ -1,4 +1,4 @@
-import type { AirSnapshot, Plan, Profile } from './types';
+import type { AirSnapshot, Plan, Profile } from './types.js';
 
 async function post<T>(body: unknown): Promise<T> {
   const res = await fetch('/api/advise', {

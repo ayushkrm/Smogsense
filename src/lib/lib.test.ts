@@ -1,12 +1,12 @@
 import { describe, expect, it, vi } from 'vitest';
-import { aqiBand, bestWindow, cigarettesEquivalent, smogTrapRisk, worstHour } from './aqi';
-import { offlinePlan } from './fallback';
-import { advise } from './gemini';
-import { commuteImpact, indoorRiskScore } from './impact';
-import { sliceNext24 } from './openMeteo';
-import { buildContext } from './prompt';
-import { parsePlan, sanitizeProfile, sanitizeSnapshot } from './validate';
-import type { AirSnapshot, Profile } from './types';
+import { aqiBand, bestWindow, cigarettesEquivalent, smogTrapRisk, worstHour } from './aqi.js';
+import { offlinePlan } from './fallback.js';
+import { advise } from './gemini.js';
+import { commuteImpact, indoorRiskScore } from './impact.js';
+import { sliceNext24 } from './openMeteo.js';
+import { buildContext } from './prompt.js';
+import { parsePlan, sanitizeProfile, sanitizeSnapshot } from './validate.js';
+import type { AirSnapshot, Profile } from './types.js';
 
 const hours = (vals: number[], startHour = 0) =>
   vals.map((aqi, i) => ({ time: `2026-11-28T${String(startHour + i).padStart(2, '0')}:00`, aqi, pm25: aqi / 2 }));

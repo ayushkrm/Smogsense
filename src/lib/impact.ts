@@ -1,4 +1,4 @@
-import type { CommuteMode, CookingFuel, Heating, Profile } from './types';
+import type { CommuteMode, CookingFuel, Heating, Profile } from './types.js';
 
 // Approximate tailpipe CO2 (g per passenger-km) and exhaust PM2.5 (mg per passenger-km), India/EU averages.
 export const COMMUTE_FACTORS: Record<CommuteMode, { label: string; co2: number; pm: number }> = {

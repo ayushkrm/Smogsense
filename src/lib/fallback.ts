@@ -1,6 +1,6 @@
-import { aqiBand, bestWindow, formatHour, smogTrapRisk, worstHour } from './aqi';
-import { COMMUTE_FACTORS, commuteImpact } from './impact';
-import type { AirSnapshot, Plan, Profile } from './types';
+import { aqiBand, bestWindow, formatHour, smogTrapRisk, worstHour } from './aqi.js';
+import { COMMUTE_FACTORS, commuteImpact } from './impact.js';
+import type { AirSnapshot, Plan, Profile } from './types.js';
 
 /** Rule-based plan used when the GenAI service is unavailable, so the app never dead-ends. */
 export function offlinePlan(snap: AirSnapshot, p: Profile): Plan {
