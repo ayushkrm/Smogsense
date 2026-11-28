@@ -92,8 +92,8 @@ export default function App() {
       <a href="#main" className="skip">Skip to content</a>
       <header className="hero">
         <div className="wrap">
-          <p className="brand" aria-hidden="true">🌫️ SmogSense</p>
-          <h1>Breathe smarter through smog season</h1>
+          <p className="brand"><img src="/logo.svg" alt="" width="44" height="44" /> SmogSense</p>
+          <h1>Breathe smarter through <mark>smog season</mark></h1>
           <p className="tag">Live air quality + Gemini-powered routines, indoor hacks and greener swaps for your family.</p>
           <LocationBar onSelect={selectPlace} busy={loadingAir} />
         </div>
@@ -115,7 +115,7 @@ export default function App() {
         {snap && (
           <div className="cta">
             <button type="button" className="btn primary" onClick={generate} disabled={loadingPlan} aria-busy={loadingPlan}>
-              {loadingPlan ? 'Building your plan…' : '✨ Generate today’s clean-air plan'}
+              {loadingPlan ? 'Building your plan…' : 'Generate today’s clean-air plan →'}
             </button>
           </div>
         )}

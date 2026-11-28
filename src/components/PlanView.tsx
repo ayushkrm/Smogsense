@@ -9,7 +9,7 @@ export function PlanView({ plan }: { plan: Plan }) {
 
       {plan.healthAlerts.length > 0 && (
         <div className="alerts" role="note" aria-label="Health alerts">
-          {plan.healthAlerts.map((a, i) => <p key={i}>⚠️ {a}</p>)}
+          {plan.healthAlerts.map((a, i) => <p key={i}><b aria-hidden="true">!</b> {a}</p>)}
         </div>
       )}
 
